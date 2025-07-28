@@ -1,0 +1,216 @@
+{
+    "business_identity": {
+        "name": "ARG Industrial Services",
+        "tagline": "",
+        "description": "We're a third-party inspection and containment firm specializing in sorting and verification services for automotive components. Operating under IATF 16949 standards, the company supports OEMs and Tier suppliers by ensuring that critical parts meet rigorous quality and compliance benchmarks before entering production. Through a combination of manual inspection, digital measurement tools, and defect documentation, the team identifies nonconforming parts, initiates rework processes, and drives continuous improvement across supply chains. Its services help reduce defect rates, avoid costly line stoppages, and maintain customer trust in fast-paced, high-stakes manufacturing environments.",
+        "industry": "Automotive Manufacturing Support / Quality Assurance Services",
+        "location": {
+            "city": "Querétaro",
+            "state": "Querétaro",
+            "country": "Mexico",
+            "address": "Parque Indstrial Bernardo Quintana, Querétaro, Qro., Mexico"
+        },
+        "year_founded": "2003",
+        "unique_selling_points": [
+            "Specialized in third-party inspection and containment for automotive components",
+            "Expertise in IATF 16949 standards",
+            "Focus on quality assurance and compliance for OEMs and Tier suppliers",
+            "Combination of manual inspection and digital measurement tools",
+            "Commitment to continuous improvement and defect reduction",
+            "High availability and quick response times",
+            "Usage of digital tools and certified equipment"
+        ],
+        "mission_statement": "",
+        "values": []
+    },
+    "target_audience": {
+        "primary_audience": "OEMs (like Ford, GM, Toyota), Tier 1 and Tier 2 suppliers",
+        "secondary_audience": [
+            "Motors and electronics components for manufacturing use",
+            "Metal components and contract manufacturing",
+            "Automotive interiors"
+        ],
+        "examples": [
+            "ZF Automotive", 
+            "Nidec",  
+            "Mosmex", 
+            "Forbia"
+        ],
+        "user_needs_or_goals": [
+            "Needs precision inspetcion and defect containment for motors and control systems",
+            "Meet global compliance",
+            "Fast response times",
+            "IATF 16949 compliance",
+            "Clear reporting and documentation",
+            "Expert inspectors",
+            "Flexible staffing",
+            "On-site support",
+            "Issue containment"
+        ],
+        "preferred_language_tone": "Formal and professional"
+    },
+    "site_goals": {
+        "main_purpose": [
+            "Client acquisition", 
+            "Brand awareness", 
+            "Finding employees", 
+            "Connecting with suppliers", 
+            "Growing in the industry", 
+            "Selling our services"
+        ],
+        "key_messages": [
+            "We ensure your components meet the highest quality standards",
+            "Quick response times to minimize production disruptions",
+            "Expertise in IATF 16949 compliance",
+            "Commitment to continuous improvement and defect reduction"
+        ],
+        "key_actions_to_encourage": [
+            "Request a consultation",
+            "Book our services",
+            "Contact us for more information",
+            "Apply for a job",
+            "Carreer opportunities",
+            "Fill out our contact form (e.g. Am I a good fit? What services do I need?)",
+            "Call us"
+        ], 
+        "success_metrics": [
+            "Forms filled out",
+            "Page visists", 
+            "Service bookings",
+            "Job applications",
+            "Contact requests",
+            "Inquiries received"
+        ] 
+    },
+    "content_structure": {
+        "planned_pages": [
+            {
+                "page_name": "ARG Industrial Services",
+                "url_path": "argis.com.mx (we have this domain)",
+                "goal_of_page": "To acquire new clients and provide information about our services",
+                "key_content_blocks": [
+                    "Introduction to ARG Industrial Services",
+                    "Overview of services offered",
+                    "Industries & Clients served (we serve companies, e.g. ZF, Nidec, Forbia)",
+                    "Equipment and technology used, certifications, and standards (why us?)",
+                    "Contact information and call to action",
+                    "Fill a form to request a consultation or service"
+                ]
+            },
+            {
+                "page_name": "About Us",
+                "url_path": "argis.com.mx/about",
+                "goal_of_page": "To provide background information about the company, its mission, and values, history",
+                "key_content_blocks": [
+                    "Company history and founding story",
+                    "Mission statement and core values",
+                    "Team introduction (key personnel, expertise)",
+                    "Certifications and industry standards compliance"
+                ]
+            },
+            {
+                "page_name": "Services",
+                "url_path": "argis.com.mx/services",
+                "goal_of_page": "To detail the services offered by ARG Industrial Services",
+                "key_content_blocks": [
+                    "List of services with descriptions (e.g., inspection, containment, rework)",
+                    "Case studies or examples of successful projects",
+                    "Metrics (how many parts inspected, defect rates reduced)",
+                    "Call to action for service inquiries"
+                ]
+            },
+            {
+                "page_name": "Jobs",
+                "url_path": "argis.com.mx/jobs", 
+                "goal_of_page": "To attract potential employees and provide information about job opportunities",
+                "key_content_blocks": [
+                    "Current job openings with descriptions",
+                    "Application process details",
+                    "Testimonials from current employees"
+                ]
+            },
+            {
+                "page_name": "Contact Us",
+                "url_path": "argis.com.mx/contact",
+                "goal_of_page": "To provide a way for potential clients to get in touch",
+                "key_content_blocks": [
+                    "Contact form for inquiries",
+                    "Phone number and email address",
+                    "Schedule a consultation",
+                    "Physical address with a map"
+                ]
+            }
+        ]
+    },
+    "branding_and_design": {
+        "logo": "It's like a blue cilinder with a white cilinder inside (same height, but smaller widht), it says ARG and has two gears on the bottom",
+        "brand_colors": [
+            {
+                "name": "Dark Deep Blue",
+                "hex": "#1B3C53",
+                "vibe": "professional, reliable, deep, you can even go for a darker model"
+            },
+            {
+                "name": "Light Blue",
+                "hex": "#456882",
+                "vibe": "just the secondary color, not as important as the dark blue, some highlights"
+            },
+            {
+                "name": "Light Beige",
+                "hex": "#D2C1B6",
+                "vibe": "neutral, clean, modern, it may be lighter than this, but not too much, I want it to look professional but not elegant"
+            },
+            {
+                "name": "Off-White",
+                "hex": "#F9F3EF",
+                "vibe": "clean, modern, professional, it may be lighter, it's professional, bold, strong, but sophiticated"
+            }
+        ],
+        "typography": "It has to be bold, strong, and professional, but not too elegant or fancy. Sans-serif fonts are preferred. Think of BMW or Tesla page.",
+        "imagery_style": "",
+        "visual_feelings": [
+            "Professional",
+            "Modern",
+            "Clean",
+            "BOLD",
+            "Strong",
+            "Technological",
+            "Advanced"
+        ],
+        "websites_you_like": [
+            {
+                "url": "https://www.mckinsey.com/",
+                "what_you_like": "I like the depth in the main page, it's dark and clean, the video is also nice, but I don't have one. The main banner attracts attention and it makes it look technologically advanced. They have a subscribe button, I want this, they have they ask for the email of the customer I want to keep these safe"
+            },
+            {
+                "url": "https://www.bmw.com/",
+                "what_you_like": "I like the clean and modern design, the use of bold typography, and the professional images. I like  the premature call to action, it clearly shows what they're selling"
+            },
+            {
+                "url": "https://www.tesla.com/",
+                "what_you_like": "The logo is perfectly clean, you can even login, they have neat cards with their services, I like that.You can swipe through the services. The map is also a nice touch, but I don't need it. They have a carreer section"
+            }
+        ],
+        "layout_preferences": "Main page is the catch, but you can also navigate towards the other pages", 
+        "dark_mode": false
+    },
+    "technical_preferences": {
+        "preferred_platform_or_stack": "html, CSS and JS (what others do you suggest?)",
+        "accessibility_priority": true,
+        "multi-language": false,
+        "need_for_login_or_auth": false,
+        "integration_requirements": ["I still don't know"],
+        "need_for_database": true
+    },
+    "timeline_and_scope": {
+        "deadline": "none",
+        "budget": "willing to invest on it, but not too much, I will develop it myself",
+        "phases": [
+            {
+                "name": "",
+                "description": "",
+                "estimated_duration": ""
+            }
+        ]
+    }
+}

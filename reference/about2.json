@@ -1,0 +1,199 @@
+{
+  "business_identity": {
+    "name": "ARG Industrial Services",
+    "tagline": "Keeping Your Line Moving", 
+    "description": "We're a third-party inspection and containment firm specializing in sorting and verification services for automotive components...",
+    "industry": "Automotive Manufacturing Support / Quality Assurance Services",
+    "location": {
+      "city": "Querétaro",
+      "state": "Querétaro",
+      "country": "Mexico",
+      "address": "Parque Industrial Bernardo Quintana, Querétaro, Qro., Mexico"
+    },
+    "year_founded": "2003",
+    "unique_selling_points": [
+      "Expertise in automotive component inspection",
+      "Comprehensive sorting and verification services",
+      "Strong focus on quality assurance and customer satisfaction"
+    ],
+    "mission_statement": "We empower automotive manufacturers to move forward with confidence. There are no small defects, prevent, defend and contain them.", 
+    "values": ["Quality", "Fast response", "Integrity"]  
+  },
+  "target_audience": {
+    "primary_audience": "OEMs (like Ford, GM, Toyota), Tier 1 and Tier 2 suppliers",
+    "secondary_focus": ["Motors", "Metal components", "Automotive interiors"],
+    "user_needs_or_goals": [
+            "Needs precision inspetcion and defect containment for motors and control systems",
+            "Meet global compliance",
+            "Fast response times",
+            "IATF 16949 compliance",
+            "Clear reporting and documentation",
+            "Expert inspectors",
+            "Flexible staffing",
+            "On-site support",
+            "Issue containment"
+    ],
+    "preferred_language_tone": "Formal and professional"
+  },
+  "site_goals": {
+    "main_purpose": ["Client acquisition", "Brand awareness", "Hiring", "Service promotion"],
+    "key_actions_to_encourage": ["Request a consultation", "Book services", "Apply for a job", "Contact us"],
+    "success_metrics": ["Forms filled", "Job applications", "Service bookings"]
+  },
+  "content_structure": {
+    "homepage": {
+      "hero_message": {
+        "headline": "Expert Automotive Component Inspection and Containment Services",
+        "subheadline": "Certified quality assurance services tailored for OEMs and Tier suppliers.",
+        "call_to_action_button": "Request a Consultation"
+      }, 
+      "main_CTA": "Request a Consultation",
+      "content_sections_order": [
+        "Hero", 
+        "Who We Are (intro + certifications)", 
+        "Our Services (cards with titles + 1-line descriptions)", 
+        "Industries We Support / Clients", 
+        "Contact Us, Careers or Join Our Team", 
+        "Newsletter Sign-up (Optional)" ]
+    },
+    "planned_pages": [
+            {
+                "page_name": "ARG Industrial Services",
+                "url_path": "argis.com.mx (we have this domain)",
+                "goal_of_page": "To acquire new clients and provide information about our services",
+                "key_content_blocks": [
+                    "Introduction to ARG Industrial Services",
+                    "Overview of services offered",
+                    "Industries & Clients served (we serve companies, e.g. ZF, Nidec, Forbia)",
+                    "Equipment and technology used, certifications, and standards (why us?)",
+                    "Contact information and call to action",
+                    "Fill a form to request a consultation or service"
+                ]
+            },
+            {
+                "page_name": "About Us",
+                "url_path": "argis.com.mx/about",
+                "goal_of_page": "To provide background information about the company, its mission, and values, history",
+                "key_content_blocks": [
+                    "Company history and founding story",
+                    "Mission statement and core values",
+                    "Team introduction (key personnel, expertise)",
+                    "Certifications and industry standards compliance"
+                ]
+            },
+            {
+                "page_name": "Services",
+                "url_path": "argis.com.mx/services",
+                "goal_of_page": "To detail the services offered by ARG Industrial Services",
+                "key_content_blocks": [
+                    "List of services with descriptions (e.g., inspection, containment, rework)",
+                    "Case studies or examples of successful projects",
+                    "Metrics (how many parts inspected, defect rates reduced)",
+                    "Call to action for service inquiries"
+                ]
+            },
+            {
+                "page_name": "Jobs",
+                "url_path": "argis.com.mx/jobs", 
+                "goal_of_page": "To attract potential employees and provide information about job opportunities",
+                "key_content_blocks": [
+                    "Current job openings with descriptions",
+                    "Application process details",
+                    "Testimonials from current employees"
+                ]
+            },
+            {
+                "page_name": "Contact Us",
+                "url_path": "argis.com.mx/contact",
+                "goal_of_page": "To provide a way for potential clients to get in touch",
+                "key_content_blocks": [
+                    "Contact form for inquiries",
+                    "Phone number and email address",
+                    "Schedule a consultation",
+                    "Physical address with a map"
+                ]
+            }
+        ]
+  },
+  "branding_and_design": {
+    "logo_description": "Blue cylinder with a white inner cylinder, says ARG, two gears on bottom",
+    "brand_colors": [
+            {
+                "name": "Dark Deep Blue",
+                "hex": "#1B3C53",
+                "vibe": "professional, reliable, deep, you can even go for a darker model"
+            },
+            {
+                "name": "Light Blue",
+                "hex": "#456882",
+                "vibe": "just the secondary color, not as important as the dark blue, some highlights"
+            },
+            {
+                "name": "Light Beige",
+                "hex": "#D2C1B6",
+                "vibe": "neutral, clean, modern, it may be lighter than this, but not too much, I want it to look professional but not elegant"
+            },
+            {
+                "name": "Off-White",
+                "hex": "#F9F3EF",
+                "vibe": "clean, modern, professional, it may be lighter, it's professional, bold, strong, but sophiticated"
+            }
+        ],
+    "typography": "Bold, strong sans-serif (BMW/Tesla-like)",
+    "imagery_style": "Real images of services, equipment, and team members",  
+    "visual_feelings": ["Tech, industry, automotive, professional, clean, modern, dark"],
+    "websites_you_like": [
+            {
+                "url": "https://www.mckinsey.com/",
+                "what_you_like": "I like the depth in the main page, it's dark and clean, the video is also nice, but I don't have one. The main banner attracts attention and it makes it look technologically advanced. They have a subscribe button, I want this, they have they ask for the email of the customer I want to keep these safe"
+            },
+            {
+                "url": "https://www.bmw.com/",
+                "what_you_like": "I like the clean and modern design, the use of bold typography, and the professional images. I like  the premature call to action, it clearly shows what they're selling"
+            },
+            {
+                "url": "https://www.tesla.com/",
+                "what_you_like": "The logo is perfectly clean, you can even login, they have neat cards with their services, I like that.You can swipe through the services. The map is also a nice touch, but I don't need it. They have a carreer section"
+            }
+        ],
+    "layout_preferences": "Main page is the catch, navigable to others",
+    "dark_mode": false,
+    "newsletter_opt_in": true
+  },
+  "technical_preferences": {
+    "preferred_stack": "HTML, CSS, JS",  
+    "accessibility_priority": true,
+    "multi-language": false,
+    "need_for_login_or_auth": false,
+    "need_for_database": true,
+    "integration_requirements": ["To be defined"]
+  },
+  "forms_and_interactions": {
+    "contact_form_fields": ["Name", "Company", "Email", "Message"], 
+    "job_application": {
+      "submission_method": "FORM",
+      "required_fields": ["Name", "Age", "Education", "Location"]
+    },
+    "email_capture": {
+      "enabled": true,
+      "purpose": "Contact and newsletter sign-up",  
+      "data_handling": "? data base ?"  
+    }
+  },
+  "timeline_and_scope": {
+    "deadline": "None",
+    "budget": "Limited but flexible; self-developed",
+    "phases": [
+      {
+        "name": "Phase 1 - Informational Site",
+        "description": "Homepage, About, Services, Contact, and Jobs with working forms (no DB)",
+        "estimated_duration": ""
+      },
+      {
+        "name": "Phase 2 - Enhanced Interactions",
+        "description": "Database connection, form submissions, email handling, analytics",
+        "estimated_duration": ""
+      }
+    ]
+  }
+}
